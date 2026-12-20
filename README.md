@@ -34,6 +34,18 @@ The objective of this task is to train two machine learning models using Scikit-
 - Model performance results.
 - Confusion matrices.
 - Model comparison table.
+Logistic Regression Results
+Accuracy: ...
+
+Decision Tree Results
+Accuracy: ...
+
+Model Comparison:
+                 Model    Accuracy
+0  Logistic Regression      ...
+1  Decision Tree            ...
+
+Model Training Completed Successfully!
 
 ### Conclusion
 Successfully trained two machine learning models
